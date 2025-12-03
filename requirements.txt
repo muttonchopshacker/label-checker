@@ -1,0 +1,2 @@
+google-cloud-asset==4.1.0
+google-cloud-resource-manager==1.15.0
